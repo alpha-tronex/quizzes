@@ -16,6 +16,7 @@
   },
   "private": true,
   "dependencies": {
+    "@alpha-tronex/quiz-shared": "https://github.com/alpha-tronex/quiz-shared/releases/download/v0.1.0/alpha-tronex-quiz-shared-0.1.0.tgz",
     "@angular-devkit/build-angular": "^20.3.14",
     "@angular/animations": "^20.3.14",
     "@angular/cli": "^20.3.14",
