@@ -15,6 +15,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@alpha-tronex/quiz-shared": "https://github.com/alpha-tronex/quiz-shared/releases/download/v0.1.0/alpha-tronex-quiz-shared-0.1.0.tgz",
     "bcrypt": "^6.0.0",
     "body-parser": "^2.2.2",
     "cors": "^2.8.5",
